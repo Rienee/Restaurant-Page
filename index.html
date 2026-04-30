@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+     integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+     crossorigin="anonymous" referrerpolicy="no-referrer"
+      />
+      <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+      <link
+      
+  rel="stylesheet"
+  
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  
+/>
+    <link rel="stylesheet" type=text/css href="style.css">
+    <title>Meon Website</title>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+         <div class="logo">
+            <a href="#">
+                <img src="images/vecteezy_chief-old-style-realistic-png-mascot-logo-ai-generative_27596286.png"
+                alt="nav_logo"
+                class="logo_">
+            </a>
+        </div>
+            <ul class="links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#booking" class="action_btn">Book a Table</a>
+            <div class="toggle_btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="dropdown_menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#booking" class="action_btn">Book a Table</a></li>
+        </div>
+    </header>
+     
+    <main>
+        <section id="hero">
+    <p>BEST IN THE CITY</p>
+
+    <h1>MAEON CUISINE</h1>
+
+    <h2>A FINE DINING EXPERIENCE</h2>
+
+    <div class="hero_buttons">
+        <a href="#menu" class="action_btn">View Menu</a>
+        <a href="#booking" class="action_btn outline" id="openBooking">Book a Table</a>
+    </div>
+</section>
+    </main>
+   
+
+    <section class="section__container menu__container" id="menu">
+           <div class="section-title">
+        <p class="section__subheader">OUR MENU</p>
+        <h2 class="section__header">WHERE EVERY FLAVOUR TELLS A STORY</h2>
+        <p class="section__text">Lorem ipsum dolor sit amet consectetur, adipisicing elit.<br> 
+            Inventore eos ratione consequatur iusto error ullam quae. <br>Quia id sit, possimus quasi itaque, </p>
+        </div>
+
+       <!-- Slider main container -->
+<div class="swiper">
+    <!-- Additional wrapper -->
+    <div class="swiper-wrapper">
+      <!-- Slides -->
+      <div class="swiper-slide"  data-aos="zoom-in">
+        <div class="menu__card menu_btn">
+            <img src="images/StockCake-Exquisite Culinary Presentation_1723666922.jpg" alt="menu" />
+            <div class="menu__card__details">
+                <h4>Italian Salmon Dish</h4>
+                <h5><span>$</span>15.00</h5>
+                <a href="#">Order Now
+                    <span><i class="ri-arrow-right-line"></i></span>
+                </a>
+            </div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="menu__card menu_btn">
+            <img src="images/StockCake-Savory Steak Dish_1723667201.jpg" alt="menu" />
+            <div class="menu__card__details">
+                <h4>Savory Steak Dish</h4>
+                <h5><span>$</span>28.00</h5>
+                <a href="#">Order Now
+                    <span><i class="ri-arrow-right-line"></i></span>
+                </a>
+            </div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="menu__card menu_btn">
+            <img src="images/StockCake-Gourmet Plated Dish_1723667139.jpg" alt="menu" />
+            <div class="menu__card__details">
+                <h4>Gourmet Plated Dish</h4>
+                <h5><span>$</span>36.00</h5>
+                <a href="#">Order Now
+                    <span><i class="ri-arrow-right-line"></i></span>
+                </a>
+            </div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="menu__card menu_btn">
+            <img src="images/StockCake-Gourmet Plated Entree_1723667150.jpg" alt="menu" />
+            <div class="menu__card__details">
+                <h4>Gourmet Plated Enteree</h4>
+                <h5><span>$</span>20.49</h5>
+                <a href="#">Order Now
+                    <span><i class="ri-arrow-right-line"></i></span>
+                </a>
+            </div>
+        </div>
+      </div>
+      <div class="swiper-slide">
+        <div class="menu__card menu_btn">
+            <img src="images/StockCake-Gourmet Salmon Dish_1723666964.jpg" alt="menu" />
+            <div class="menu__card__details">
+                <h4>Gourmet Salmon Dish</h4>
+                <h5><span>$</span>12.00</h5>
+                <a href="#">Order Now
+                    <span><i class="ri-arrow-right-line"></i></span>
+                </a>
+            </div>
+        </div>
+      </div>
+      
+    
+  </div>
+    </section>
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+
+   <section class="section__container about__container" id="about">
+
+    <div class="maeon" data-aos="fade-left">
+        <img src="images/StockCake-Joyful Dinner Gathering_1723667560.jpg" alt="about image">
+    </div>
+
+    <div class="about__details" data-aos="fade-left">
+
+        <p class="about__subheader">ABOUT US</p>
+
+        <h2 class="about__title">MAEON CUISINE</h2>
+
+        <p class="about__description">
+            Maeon Cuisine is a fine dining restaurant created to deliver unforgettable culinary experiences.
+            We combine passion, creativity, and fresh ingredients to bring you meals that feel both luxurious and comforting.
+        </p>
+
+        <p class="about__description">
+            Our goal is simple — to make every guest feel at home while enjoying world-class dishes prepared by skilled chefs.
+        </p>
+
+        <div class="customer__details">
+            <img src="images/StockCake-Chef's Passionate Moment_1741884227.jpg" alt="chef">
+            <div>
+                <h4>Head Chef</h4>
+                <h5>Culinary Specialist</h5>
+            </div>
+        </div>
+
+        <div class="rating">
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-fill"></i></span>
+            <span><i class="ri-star-line"></i></span>
+            <span>4.9</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section__container booking__container" id="booking">
+
+  <!-- LEFT SIDE (FORM) -->
+  <div class="booking__form" data-aos="fade-up">
+    <h2 class="booking__title">Book a Table</h2>
+
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="date" required>
+      <input type="time" required>
+
+      <select required>
+        <option value="">Number of Guests</option>
+        <option>1 Person</option>
+        <option>2 People</option>
+        <option>3–4 People</option>
+        <option>5+ People</option>
+      </select>
+
+      <button type="submit">Confirm Reservation</button>
+    </form>
+  </div>
+
+  <!-- RIGHT SIDE (TEXT) -->
+  <div class="booking__details" data-aos="fade-up" data-aos-delay="200">
+    <p class="about__subheader">RESERVATION</p>
+    <h2 class="about__title">Reserve Your Experience</h2>
+
+    <p class="about__description">
+      Secure your spot at Maeon Cuisine and enjoy a fine dining experience
+      crafted just for you. Whether it's a romantic dinner or a gathering
+      with friends, we ensure every moment is unforgettable.
+    </p>
+
+    <p class="about__description">
+      Book in advance to avoid waiting and let us prepare the perfect
+      atmosphere for your visit.
+    </p>
+  </div>
+
+</section>
+
+<section class="section__container contact__container" id="contact">
+
+  <!-- LEFT SIDE -->
+  <div class="contact__brand">
+    <img src="images/vecteezy_chief-old-style-realistic-png-mascot-logo-ai-generative_27596286.png" alt="logo">
+
+    <p>
+      Maeon Cuisine is dedicated to delivering fine dining experiences
+      crafted with passion, elegance, and unforgettable flavors.
+    </p>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="contact__info">
+
+    <div class="contact__box">
+      <h3>Location</h3>
+      <p>Building A 12, rue de Bouillon L-1248 Luxembourg</p>
+    </div>
+
+    <div class="contact__box">
+      <h3>Reservations</h3>
+      <p>+88-321-321654</p>
+    </div>
+
+    <div class="contact__box">
+      <h3>Opening Hours</h3>
+      <p>09:00am – 01:00pm</p>
+    </div>
+
+    <div class="contact__socials">
+      <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+    </div>
+
+  </div>
+
+</section>
+
+      <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: false,   // allow replay globally
+    mirror: true   // animate when scrolling up too
+  });
+</script>
+</script>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+</html>
